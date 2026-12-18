@@ -1,0 +1,6 @@
+# Local builds and experiment evidence
+/bin/
+/perfscout
+/runs/
+*.test
+*.prof
